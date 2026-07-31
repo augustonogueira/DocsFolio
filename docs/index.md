@@ -1,17 +1,29 @@
 # Welcome to DocsFolio
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+This is my documenting exercise.
 
-## Commands
+## Who's This For (or, WTF)
 
-* `mkdocs new [dir-name]` - Create a new project.
-* `mkdocs serve` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
+If you're a non-technical PM who's trying to understand how to use something you like, you've come to the right place... provided we like the same things. I'll do my best to add as many cool products as I can, so do check in from time to time to see what's new.
+If you're an experienced technical writer, you've also hit jackpot: feel free to critique, suggest and vent.
 
-## Project layout
+## Why I'm doing this
 
-    mkdocs.yml    # The configuration file.
-    docs/
-        index.md  # The documentation homepage.
-        ...       # Other markdown pages, images and other files.
+I'm not a dev. I'm not a writer. But I do like to learn by doing. Plus, there are products that get avoided simply because they're hard to break into, especially if you're not the ICP (Ideal Customer Profile) for it. So I'm here to make products ICPless. Anyone who likes it can try it, even if just for fun/learning.
+Side benefit: closing gaps on cool products' documentation.
+
+## What I'm adding on top of the official docs
+
+Motto: anyone can understand, regardless of how technical.
+
+* Any technical term gets defined inlined or linked to the first use.
+* TL/DRs are instructive and come first. Deeper dives come next.
+* "How I felt implementing myself" is baked into the narrative so you can relate and surpass any blocker.
+
+## How the site is organized (or will be, with time)
+
+- Home
+- API / product docs
+- Tutorials
+- Open Source Practice
+- Case Studies  
